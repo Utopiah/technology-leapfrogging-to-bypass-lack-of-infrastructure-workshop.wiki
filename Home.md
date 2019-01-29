@@ -30,3 +30,7 @@
 * economical perspective
   * https://www.adb.org/results/leapfrogging-mobile-telephony
   * https://openknowledge.worldbank.org/bitstream/handle/10986/27934/117820-BRI-P156896-PUBLIC-8p-ADD-SERIES-WBJobsNoteWEB.pdf?sequence=1&isAllowed=y
+
+# Inspirational use cases
+* https://www.unicef.org/stories/humanitarian-drone-corridor-launched-malawi
+* https://www.youtube.com/watch?v=cRTNvWcx9Oo
