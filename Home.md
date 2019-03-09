@@ -1,3 +1,5 @@
+Potential location and date : CCCamp 2019, 21-25 August 2019 in Mildenberg Brick Work Parknear Zehdenick, Germany
+
 # Format
 
 - objective : match places where lack of infrastructure if causing catastrophic problems with emerging technologies allowing to bypass that lack with teams implementing the solution
